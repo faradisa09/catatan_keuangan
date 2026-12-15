@@ -1,0 +1,124 @@
+
+<?php
+include "koneksi.php";
+include "cek_login.php";
+
+
+
+$
+$cari = $_GET['cari'] ?? '';
+$jenis = $_GET['jenis'] ?? '';
+
+$sql = "SELECT * FROM transaksi WHERE keterangan LIKE ?";
+$kata = "%" . $cari . "%";
+
+if ($jenis == "Pemasukan" || $jenis == "Pengeluaran") {
+    $sql .= " AND jenis = ?";
+}
+
+$sql .= " ORDER BY tanggal DESC";
+
+$stmt = mysqli_prepare($koneksi, $sql);
+
+if ($jenis == "Pemasukan" || $jenis == "Pengeluaran") {
+    mysqli_stmt_bind_param($stmt, "ss", $kata, $jenis);
+} else {
+    mysqli_stmt_bind_param($stmt, "s", $kata);
+}
+
+mysqli_stmt_execute($stmt);
+$query = mysqli_stmt_get_result($stmt);
+?>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Transaksi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>DATA TRANSAKSI</h1>
+    <p>Daftar pemasukan dan pengeluaran</p>
+</header>
+
+<nav>
+    <a href="index.php">Beranda</a>
+    <a href="transaksi.php">Data Transaksi</a>
+    <a href="tambah.php">Tambah Transaksi</a>
+    <a href="laporan.php">Laporan</a>
+</nav>
+
+
+<div class="container">
+    <h2>Daftar Transaksi</h2>
+
+
+<form method="GET" action="transaksi.php">
+    <input type="text" name="cari"
+    placeholder="Cari transaksi...">
+
+    <select name="jenis">
+        <option value="">Semua Transaksi</option>
+        <option value="Pemasukan">Pemasukan</option>
+        <option value="Pengeluaran">Pengeluaran</option>
+    </select>
+
+    <button type="submit" class="tombol">Filter</button>
+</form>
+
+
+    <form method="GET" action="transaksi.php" class="form-cari">
+        <input
+            type="text"
+            name="cari"
+            placeholder="Cari keterangan transaksi..."
+            value="<?= htmlspecialchars($_GET['cari'] ?? '') ?>"
+        >
+        <button type="submit" class="tombol">Cari</button>
+        <a href="transaksi.php" class="tombol">Reset</a>
+    </form>
+
+    <br>
+    <a href="tambah.php" class="tombol">+ Tambah Transaksi</a>
+</div>
+
+    <a href="tambah.php" class="tombol">+ Tambah Transaksi</a>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Tanggal</th>
+            <th>Keterangan</th>
+            <th>Jenis</th>
+            <th>Jumlah</th>
+            <th>Aksi</th>
+        </tr>
+
+        <?php
+        $no = 1;
+        while ($data = mysqli_fetch_assoc($query)) {
+        ?>
+        <tr>
+            <td><?= $no++ ?></td>
+            <td><?= htmlspecialchars($data['tanggal']) ?></td>
+            <td><?= htmlspecialchars($data['keterangan']) ?></td>
+            <td><?= htmlspecialchars($data['jenis']) ?></td>
+            <td>Rp <?= number_format($data['jumlah'],0,',','.') ?></td>
+            <td>
+                <a href="edit.php?id=<?= $data['id'] ?>">Edit</a>
+                <a href="hapus.php?id=<?= $data['id'] ?>"
+                 ="return confirm('Yakin ingin menghapus?')">
+                 Hapus
+                </a>
+            </td>
+        </tr>
+        <?php } ?>
+    </table>
+</div>
+
+</body>
+</html>
+
