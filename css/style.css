@@ -222,3 +222,11 @@ input[type="month"] {
 button {
     font-family: Arial, sans-serif;
 }
+.judul-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    color: white;
+    font-size: 30px;
+}

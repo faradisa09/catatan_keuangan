@@ -3,7 +3,7 @@
 include "koneksi.php";
 include "cek_login.php";
 
-
+$cari = $_GET['cari'] ?? '';
 
 $
 $cari = $_GET['cari'] ?? '';

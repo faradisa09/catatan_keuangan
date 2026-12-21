@@ -47,7 +47,20 @@ if (isset($_POST['login'])) {
 <body>
 
 <header>
-    <h1>CATATAN KEUANGAN</h1>
+    <h1 class="judul-logo">
+    <svg width="42" height="42" viewBox="0 0 24 24"
+         fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="3" y="6" width="18" height="15" rx="3"
+              stroke="#ffffff" stroke-width="1.8"/>
+        <path d="M3 9V6C3 4.9 3.9 4 5 4H18"
+              stroke="#ffffff" stroke-width="1.8"
+              stroke-linecap="round"/>
+        <path d="M16 13H21V17H16C14.9 17 14 16.1 14 15C14 13.9 14.9 13 16 13Z"
+              stroke="#E8BD65" stroke-width="1.8"/>
+        <circle cx="17" cy="15" r="0.8" fill="#E8BD65"/>
+    </svg>
+    CATATAN KEUANGAN
+</h1>
     <p>Silakan masuk ke akun kamu</p>
 </header>
 
