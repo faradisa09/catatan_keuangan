@@ -4,13 +4,20 @@ include "koneksi.php";
 include "cek_login.php";
 
 
-$pemasukan = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT SUM(jumlah) AS total FROM transaksi WHERE jenis='Pemasukan'"))['total'] ?? 0;
+$q_masuk  = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pemasukan'");
+$q_keluar = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pengeluaran'");
+$q_jumlah = mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM transaksi") ;
 
-$pengeluaran = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT SUM(jumlah) AS total FROM transaksi WHERE jenis='Pengeluaran'"))['total'] ?? 0;
+if (!$q_masuk || !$q_keluar || !$q_jumlah) {
+    die("Terjadi kesalahan pada query: " . mysqli_error($koneksi));
+}
 
+
+$pemasukan   = $q_masuk ? (int) (mysqli_fetch_assoc($q_masuk)['total']?? 0) : 0;
+$pengeluaran = $q_keluar ? (int) (mysqli_fetch_assoc($q_keluar)['total']?? 0) : 0;
+$jumlah      = $q_jumlah ? (int)(mysqli_fetch_assoc($q_jumlah)['total']?? 0) : 0;
 $saldo = $pemasukan - $pengeluaran;
 
-$jumlah = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM transaksi"))['total'];
 ?>
 
 <!DOCTYPE html>
