@@ -54,7 +54,7 @@ $saldo = $pemasukan - $pengeluaran;
     <input type="month" name="bulan"
     value="<?= htmlspecialchars($bulan) ?>">
 
-    <button type="submit" class="tombol">
+    <button type="submit" class="tombol" style="background: silver; color: black;">
         Tampilkan Laporan
     </button>
 </form>
@@ -101,7 +101,7 @@ new Chart(document.getElementById('grafikKeuangan'), {
                 <?= (float)$pemasukan ?>,
                 <?= (float)$pengeluaran ?>
             ],
-            backgroundColor: ['#176b9a', '#102a43']
+            backgroundColor: ['#158003d', '#b91c1c']
         }]
     }
 });
