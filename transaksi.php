@@ -83,9 +83,7 @@ $query = mysqli_stmt_get_result($stmt);
 
     <br>
     <a href="tambah.php" class="tombol">+ Tambah Transaksi</a>
-</div>
 
-    <a href="tambah.php" class="tombol">+ Tambah Transaksi</a>
 
     <table>
         <tr>
@@ -110,7 +108,7 @@ $query = mysqli_stmt_get_result($stmt);
             <td>
                 <a href="edit.php?id=<?= $data['id'] ?>">Edit</a>
                 <a href="hapus.php?id=<?= $data['id'] ?>"
-                 ="return confirm('Yakin ingin menghapus?')">
+                 onclick="return confirm('Yakin ingin menghapus?')">
                  Hapus
                 </a>
             </td>
