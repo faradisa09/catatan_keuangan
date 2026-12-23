@@ -45,6 +45,7 @@ include "cek_login.php";
         min="1" placeholder="Contoh: 50000" required><br><br>
 
         <button type="submit" class="tombol">Simpan</button>
+        <a href="transaksi.php" class="batal">Batal</a>
 
     </form>
 </div>

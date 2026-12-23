@@ -263,4 +263,9 @@ button {
 .card.keluar p {
     color:#b91c1c;
 }
+.batal{
+    margin-left: 10px;
+    color:#b91c1c;
+    text-decoration: none;
+}
     
