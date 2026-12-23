@@ -52,12 +52,10 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
             <div class="card kartu-saldo">
             <h3>Total Saldo</h3>
             <p>Rp <?= number_format($saldo, 0, ',', '.') ?></p>
-            <div class="card"style="width: <?= min($terpakai, 100) ?>%"></span></div>
+            <div class="bar"><span style="width: <?= min($terpakai, 100) ?>% ; background: #b91c1c;"></span></div>
             <small><?=$terpakai ?>% dari pemasukan sudah terpakai</small>
-            
-            <p><?= $terpakai ?>%</p>
         </div>
-        
+
 
         <div class="card">
             <h3>Total Pemasukan</h3>
@@ -69,14 +67,14 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
             <p style="color: #b91c1c;">Rp <?= number_format($pengeluaran, 0, ',', '.') ?></p>
         </div>
 
-        
 
-        <div class="card">
-            <h3>Jumlah Transaksi</h3>
-            <p><?= $jumlah ?></p>
-        </div>
+    </div>
+</div>
 
-        
+</body>
+</html>
+
+
     </div>
 </div>
 
