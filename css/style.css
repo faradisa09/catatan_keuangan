@@ -268,4 +268,17 @@ button {
     color:#b91c1c;
     text-decoration: none;
 }
-    
+.btn-edit, .btn-hapus {
+    display : inline-block;
+    padding: 6px 12 px;
+    margin: 2px;
+    border-radius: 5px;
+    color: white !important;
+    text-decoration: none;
+}    
+.btn-edit { 
+    background-color: #2563eb !important; 
+}
+.btn-hapus { 
+    background-color: #dc2626 !important;
+}

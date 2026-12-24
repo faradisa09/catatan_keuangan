@@ -106,10 +106,11 @@ $query = mysqli_stmt_get_result($stmt);
             <td><?= htmlspecialchars($data['jenis']) ?></td>
             <td>Rp <?= number_format($data['jumlah'],0,',','.') ?></td>
             <td>
-                <a href="edit.php?id=<?= $data['id'] ?>">Edit</a>
-                <a href="hapus.php?id=<?= $data['id'] ?>"
-                 onclick="return confirm('Yakin ingin menghapus?')">
-                 Hapus
+                <a href="edit.php?id=<?= $row['id'] ?>" 
+                style="color: blue">Edit</a>
+                <a href="hapus.php?id=<?= $row['id'] ?>" 
+                style="color: red ;"
+                 onclick="return confirm('Yakin mau hapus data ini? ')">Hapus</a>
                 </a>
             </td>
         </tr>
