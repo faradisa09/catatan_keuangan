@@ -18,7 +18,7 @@ if($_SERVER['REQUEST_METHOD']== 'POST') {
     mysqli_stmt_bind_param($stmt, "ssss", $tanggal, $keterangan, $jenis, $jumlah);
     
     
-    if (mysqli_stmt_execute($stmt)) {
+    if (!mysqli_stmt_execute($stmt)) {
         die("Gagal menyimpan: " . mysqli_stmt_error($stmt));
         
     }
