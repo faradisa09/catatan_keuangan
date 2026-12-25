@@ -58,9 +58,13 @@ $query = mysqli_stmt_get_result($stmt);
 
 
 <form method="GET" action="transaksi.php">
-    <input type="text" name="cari"
-    placeholder="Cari transaksi...">
+    <span class="kotak-cari">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" name="cari"
+        placeholder="Cari transaksi...">
 
+    </span>
+    
     <select name="jenis">
         <option value="">Semua Transaksi</option>
         <option value="Pemasukan">Pemasukan</option>
@@ -78,8 +82,8 @@ $query = mysqli_stmt_get_result($stmt);
             placeholder="Cari keterangan transaksi..."
             value="<?= htmlspecialchars($_GET['cari'] ?? '') ?>"
         >
-        <button type="submit" class="tombol">Cari</button>
-        <a href="transaksi.php" class="tombol">Reset</a>
+        <button type="submit" class="tombol"><i class="fa-solid fa=magnifying-galss"></i>Cari</button>
+        <a href="transaksi.php" class="tombol"><i class="fa-solid fa-rotate"></i>Reset</a>
     </form>
 
     <br>

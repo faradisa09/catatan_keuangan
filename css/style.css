@@ -328,3 +328,55 @@ td a[href^="hapus.php"]{
 }
 td a[href^="edit.php"] { background: #1e3a8a !important;}
 td a[href^="hapus.php"] { background: #b91c1c!important;}
+
+
+header {
+    padding: 20px 10px 4px;
+    margin-bottom: 0;
+}
+
+nav {
+    padding: 10px;
+    margin-top: 0;
+}
+
+
+.kotak-cari {
+    display: block;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.kotak-cari i {
+    position: absolute;
+    left: 14px;
+    top: 13px;
+    color: #64748b;
+}
+
+.kotak-cari input {
+    width: 100%;
+    margin: 0;
+    padding-left: 40px;
+}
+
+
+.form-cari {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.form-cari input {
+    flex: 1;
+    margin: 0;
+}
+
+.form-cari .tombol {
+    background: #1e3a8a !important;
+    color: #ffffff !important;
+    padding: 12px 22px;
+    margin: 0;
+    border-radius: 8px;
+    text-decoration: none;
+}
