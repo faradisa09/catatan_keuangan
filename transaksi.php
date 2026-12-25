@@ -35,25 +35,26 @@ $query = mysqli_stmt_get_result($stmt);
 <head>
     <meta charset="UTF-8">
     <title>Data Transaksi</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
 <header>
-    <h1>DATA TRANSAKSI</h1>
+    <h1><i class="fa-solid fa-wallet"></i> DATA TRANSAKSI</h1>
     <p>Daftar pemasukan dan pengeluaran</p>
 </header>
 
 <nav>
-    <a href="index.php">Beranda</a>
-    <a href="transaksi.php">Data Transaksi</a>
-    <a href="tambah.php">Tambah Transaksi</a>
-    <a href="laporan.php">Laporan</a>
+    <a href="index.php"><i class="fa-solid fa-house"></i>Beranda</a>
+    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i>Data Transaksi</a>
+    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i>Tambah Transaksi</a>
+    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i>Laporan</a>
 </nav>
 
 
 <div class="container">
-    <h2>Daftar Transaksi</h2>
+    <h2><i class="fa-solid fa-calculator"></i>Daftar Transaksi</h2>
 
 
 <form method="GET" action="transaksi.php">
