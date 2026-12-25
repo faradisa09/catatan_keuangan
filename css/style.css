@@ -307,3 +307,24 @@ input:not([type="submit"]) , select{
 }
 table { width: 100%; border-collapse: collapse; background: #fff;}
 tr:hover td { background: #eff6ff;}
+
+a[href="tambah.php"]:not(nav a) {
+  background: #1e3a8a !important;
+  color: #fff !important;
+  border-radius: 8px;
+}
+td a[href^="edit.php"],
+td a[href^="hapus.php"]{
+    display: inline-blok;
+    font-family: Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-decoration: none;
+    padding: 5px 14px;
+    margin: 2px;
+    border-radius: 16px ;
+    color: #fff !important;
+
+}
+td a[href^="edit.php"] { background: #1e3a8a !important;}
+td a[href^="hapus.php"] { background: #b91c1c!important;}
