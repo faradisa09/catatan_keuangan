@@ -30,7 +30,7 @@ $saldo = $pemasukan - $pengeluaran;
 <head>
     <meta charset="UTF-8">
     <title>Laporan Keuangan</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -101,7 +101,7 @@ new Chart(document.getElementById('grafikKeuangan'), {
                 <?= (float)$pemasukan ?>,
                 <?= (float)$pengeluaran ?>
             ],
-            backgroundColor: ['#158003d', '#b91c1c']
+            backgroundColor: ['#15803d', '#b91c1c']
         }]
     }
 });

@@ -28,7 +28,7 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
 <head>
     <meta charset="UTF-8">
     <title>Catatan Keuangan</title>
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 

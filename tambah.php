@@ -6,7 +6,7 @@ include "cek_login.php";
 <head>
     <meta charset="UTF-8">
     <title>Tambah Transaksi</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 

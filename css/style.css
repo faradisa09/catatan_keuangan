@@ -282,3 +282,28 @@ button {
 .btn-hapus { 
     background-color: #dc2626 !important;
 }
+* { box-sizing: border-box;}
+body { background:#f1f5f9 !important; }
+
+header , nav , th { background:#1e3a8a !important; color: #fff !important;}
+
+form {
+    width : 100% !important;
+    max-width: 720px !important;
+    margin: 0 0 16px !important;
+}
+
+button, input[type="submit"]{
+    background: #1e3a8a !important;
+    color: #fff !important;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    cursor: pointer;
+}
+input:not([type="submit"]) , select{
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px;
+}
+table { width: 100%; border-collapse: collapse; background: #fff;}
+tr:hover td { background: #eff6ff;}
