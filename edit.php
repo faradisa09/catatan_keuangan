@@ -4,7 +4,7 @@ include "koneksi.php";
 include "cek_login.php";
 
 
-$id = $_GET['id'];
+$id = (int) ($_GET['id'] ?? 0);
 
 $query = mysqli_query($koneksi, "SELECT * FROM transaksi WHERE id='$id'");
 $data = mysqli_fetch_assoc($query);
@@ -19,20 +19,46 @@ if (!$data) {
 <head>
     <meta charset="UTF-8">
     <title>Edit Transaksi</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <style>
+        .container { 
+            max-width: 560px; 
+            margin: 24px auto; 
+            padding: 0 16px; 
+        }
+        .container h2 { 
+            text-align: 
+            center; 
+        }
+        .container form { 
+            margin: 0 auto !important;
+         }
+        .container button { 
+            width: 100%;
+         }
+        header {
+            position: static !important;
+            border: none !important;
+            border-radius: 0 !important;
+            padding: 20px 10px 4px !important;
+
+    }
+    </style>
 </head>
 <body>
 
 <header>
-    <h1>EDIT TRANSAKSI</h1>
+    <h1><i class="fa-solid fa-pen-to-square"></i>EDIT TRANSAKSI</h1>
     <p>Perbaiki data keuangan kamu</p>
 </header>
 
 <nav>
-    <a href="index.php">Beranda</a>
-    <a href="transaksi.php">Data Transaksi</a>
-    <a href="tambah.php">Tambah Transaksi</a>
-    <a href="laporan.php">Laporan</a>
+    <a href="index.php"><i class="fa-solid fa-house"></i>Beranda</a>
+    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i>Data Transaksi</a>
+    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i>Tambah Transaksi</a>
+    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i>Laporan</a>
 </nav>
 
 <div class="container">

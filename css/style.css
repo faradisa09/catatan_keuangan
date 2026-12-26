@@ -418,3 +418,8 @@ header {
 
 
 }
+header {
+    position: static !important;
+    border: none !important;
+    border-radius: 0 !important;
+}

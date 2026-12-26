@@ -53,6 +53,15 @@ $saldo = $pemasukan - $pengeluaran;
     .ringkasan .card:nth-child(3) {
         border-left-color: #1e3a8a !important;
     }
+     .ringkasan {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .ringkasan button {
+        grid-column: 1;
+        justify-self: start;
+    }
 </style>
 </head>
 <body>
