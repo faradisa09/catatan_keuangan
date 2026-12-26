@@ -380,3 +380,41 @@ nav {
     border-radius: 8px;
     text-decoration: none;
 }
+i.fa-solid {
+    margin-right: 6px;
+}
+.ringkasan {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.ringkasan > div {
+    flex: 1;
+    margin: 0;
+}
+
+.ringkasan > div:nth-child(2) {
+    border-left-color: #b91c1c !important;
+}
+
+.ringkasan > div:nth-child(3) {
+    border-left-color: #1e3a8a !important;
+}
+header {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+
+.logout:hover {
+    background: #b91c1c;
+    border-color: #b91c1c;
+
+
+}

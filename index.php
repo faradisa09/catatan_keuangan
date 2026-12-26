@@ -28,20 +28,38 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
 <head>
     <meta charset="UTF-8">
     <title>Catatan Keuangan</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        header { position: relative; }
+
+    header a.logout {
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        color: #ffffff !important;
+        border: 1px solid #ffffff;
+        border-radius: 8px;
+        padding: 8px 14px;
+        text-decoration: none;
+    }
+    header a.logout:hover { background: #b91c1c; }
+
+    </style>
 </head>
 <body>
 
 <header>
-    <h1>CATATAN KEUANGAN</h1>
+    <a href="logout.php" class="logout"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+    <h1><i class="fa-solid fa-wallet"></i>CATATAN KEUANGAN</h1>
     <p>Aplikasi Pengelolaan Keuangan Pribadi</p>
 </header>
 
 <nav>
-    <a href="index.php">Beranda</a>
-    <a href="transaksi.php">Data Transaksi</a>
-    <a href="tambah.php">Tambah Transaksi</a>
-    <a href="laporan.php">Laporan</a>
+    <a href="index.php"><i class="fa-solid fa-house"></i> Beranda</a>
+    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i> Data Transaksi</a>
+    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i> Tambah Transaksi</a>
+    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i> Laporan</a>
 </nav>
 
 <div class="container">
@@ -50,7 +68,7 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
 
         <div class="dashboard">
             <div class="card kartu-saldo">
-            <h3>Total Saldo</h3>
+            <h3><i class="fa-solid fa-wallet"></i>Total Saldo</h3>
             <p>Rp <?= number_format($saldo, 0, ',', '.') ?></p>
             <div class="bar"><span style="width: <?= min($terpakai, 100) ?>% ; background: #b91c1c;"></span></div>
             <small><?=$terpakai ?>% dari pemasukan sudah terpakai</small>
@@ -58,12 +76,12 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
 
 
         <div class="card">
-            <h3>Total Pemasukan</h3>
+            <h3><i class="fa-solid fa-arrow-down"></i> Total Pemasukan</h3>
             <p>Rp <?= number_format($pemasukan, 0, ',', '.') ?></p>
         </div>
 
         <div class="card" style="border-left-color: #b91c1c;">
-            <h3 style="color: #b91c1c;">Total Pengeluaran</h3>
+            <h3 style="color: #b91c1c;"><i class="fa-solid fa-arrow-up"></i>Total Pengeluaran</h3>
             <p style="color: #b91c1c;">Rp <?= number_format($pengeluaran, 0, ',', '.') ?></p>
         </div>
 

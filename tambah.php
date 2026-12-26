@@ -6,20 +6,21 @@ include "cek_login.php";
 <head>
     <meta charset="UTF-8">
     <title>Tambah Transaksi</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
 <header>
-    <h1>TAMBAH TRANSAKSI</h1>
+    <h1><i class="fa-solid fa-wallet"></i>TAMBAH TRANSAKSI</h1>
     <p>Catat pemasukan dan pengeluaran kamu</p>
 </header>
 
 <nav>
-    <a href="index.php">Beranda</a>
-    <a href="transaksi.php">Data Transaksi</a>
-    <a href="tambah.php">Tambah Transaksi</a>
-    <a href="laporan.php">Laporan</a>
+    <a href="index.php"><i class="fa-solid fa-house"></i>Beranda</a>
+    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i> Data Transaksi</a>
+    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i> Tambah Transaksi</a>
+    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i> Laporan</a>
 </nav>
 
 <div class="container">

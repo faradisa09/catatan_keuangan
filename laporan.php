@@ -30,20 +30,43 @@ $saldo = $pemasukan - $pengeluaran;
 <head>
     <meta charset="UTF-8">
     <title>Laporan Keuangan</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+    .ringkasan {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .ringkasan .card {
+        flex: 1;
+        width: auto !important;
+        margin: 0 !important;
+    }
+
+    .ringkasan .card:nth-child(2) {
+        border-left-color: #b91c1c !important;
+    }
+
+    .ringkasan .card:nth-child(3) {
+        border-left-color: #1e3a8a !important;
+    }
+</style>
 </head>
 <body>
 
 <header>
-    <h1>LAPORAN KEUANGAN</h1>
+    <h1><i class="fa-solid fa-chart-column"></i>LAPORAN KEUANGAN</h1>
     <p>Ringkasan keuangan pribadi</p>
 </header>
 
 <nav>
-    <a href="index.php">Beranda</a>
-    <a href="transaksi.php">Data Transaksi</a>
-    <a href="tambah.php">Tambah Transaksi</a>
-    <a href="laporan.php">Laporan</a>
+    <a href="index.php"><i class="fa-solid fa-house"></i> Beranda</a>
+    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i> Data Transaksi</a>
+    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i> Tambah Transaksi</a>
+    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i> Laporan</a>
 </nav>
 
 <div class="container">
@@ -63,6 +86,7 @@ $saldo = $pemasukan - $pengeluaran;
 
     <h2>Ringkasan Keuangan</h2>
 
+<div class="ringkasan" >
     <div class="card">
         <h3>Total Pemasukan</h3>
         <p>Rp <?= number_format($pemasukan,0,',','.') ?></p>
@@ -83,6 +107,9 @@ $saldo = $pemasukan - $pengeluaran;
     </button>
 </div>
 
+
+</div>
+    
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
 <div class="container">
