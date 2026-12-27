@@ -43,6 +43,7 @@ if (isset($_POST['login'])) {
     <meta charset="UTF-8">
     <title>Login Catatan Keuangan</title>
     <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         .container { 
             max-width: 380px; 
@@ -94,18 +95,7 @@ if (isset($_POST['login'])) {
 
 <header>
     <h1 class="judul-logo">
-    <svg width="42" height="42" viewBox="0 0 24 24"
-         fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="3" y="6" width="18" height="15" rx="3"
-              stroke="#ffffff" stroke-width="1.8"/>
-        <path d="M3 9V6C3 4.9 3.9 4 5 4H18"
-              stroke="#ffffff" stroke-width="1.8"
-              stroke-linecap="round"/>
-        <path d="M16 13H21V17H16C14.9 17 14 16.1 14 15C14 13.9 14.9 13 16 13Z"
-              stroke="#E8BD65" stroke-width="1.8"/>
-        <circle cx="17" cy="15" r="0.8" fill="#E8BD65"/>
-    </svg>
-    CATATAN KEUANGAN
+   <i class="fa-solid fa-wallet"></i> CATATAN KEUANGAN
 </h1>
     <p>Silakan masuk ke akun kamu</p>
     
