@@ -70,34 +70,61 @@ if (isset($_POST['login'])) {
             box-sizing: border-box; 
         }
         .container .tombol {
-             width: 100%;
+            width: 100%;
              }
         .footer { 
             text-align: center; 
             padding: 20px;
-             color: #64748b; 
+            color: #64748b; 
             }
         body {
-             min-height: 100vh; 
-             margin: 0;
-              display: flex;
-               flex-direction: column;
+            min-height: 100vh; 
+            margin: 0;
+            display: flex;
+            flex-direction: column;
              }
         .footer { 
             margin-top: auto;
-             background: white;
+            background: white;
             border-top: 1px solid #dee2e6;
-             font-size: 14px;
+            font-size: 14px;
              }
+        header.atas {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 9%;
+            margin: 0;
+            background: #1e3a8a;
+            color: white; 
+        }
+        .brand {
+            font-size: 20px; 
+            font-weight: bold;
+            display: flex; 
+            align-items: center;
+            gap: 10px; }
+        .btn-masuk { 
+            color: white;
+            border: 1px solid white; 
+            border-radius: 4px;
+            padding: 6px 12px;
+            text-decoration: none; 
+            font-size: 14px;
+         }
+        .btn-masuk:hover {
+            background: white;
+            color: #1e3a8a; 
+        }
     </style>
 </head>
 <body>
 
 <header>
-    <h1 class="judul-logo">
-   <i class="fa-solid fa-wallet"></i> CATATAN KEUANGAN
-</h1>
-    <p>Silakan masuk ke akun kamu</p>
+    <div class="brand">
+        <i class="fa-solid fa-wallet"></i> Catatan Keuangan
+    </div>
+    <a href="login.php" class="btn-masuk">Masuk</a>
     
 </header>
 

@@ -20,4 +20,5 @@ mysqli_stmt_execute($query);
 
 header("Location: transaksi.php");
 exit;
+
 ?>
