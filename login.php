@@ -43,6 +43,52 @@ if (isset($_POST['login'])) {
     <meta charset="UTF-8">
     <title>Login Catatan Keuangan</title>
     <link rel="stylesheet" href="css/style.css?v=2">
+    <style>
+        .container { 
+            max-width: 380px; 
+            width: 90%; 
+            margin: 30px auto;
+            padding: 24px; 
+            background: white; 
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,.08);
+         }
+        .container h2 { 
+            color: #1e3a8a;
+             margin: 0 0 16px;
+             }
+        .container form { 
+            background: transparent; 
+            box-shadow: none;
+            padding: 0; 
+            margin: 0;
+            width: 100%; 
+        }
+        .container input { 
+            width: 100%;             
+            box-sizing: border-box; 
+        }
+        .container .tombol {
+             width: 100%;
+             }
+        .footer { 
+            text-align: center; 
+            padding: 20px;
+             color: #64748b; 
+            }
+        body {
+             min-height: 100vh; 
+             margin: 0;
+              display: flex;
+               flex-direction: column;
+             }
+        .footer { 
+            margin-top: auto;
+             background: white;
+            border-top: 1px solid #dee2e6;
+             font-size: 14px;
+             }
+    </style>
 </head>
 <body>
 
@@ -62,6 +108,7 @@ if (isset($_POST['login'])) {
     CATATAN KEUANGAN
 </h1>
     <p>Silakan masuk ke akun kamu</p>
+    
 </header>
 
 <div class="container">
@@ -83,6 +130,7 @@ if (isset($_POST['login'])) {
         </button>
     </form>
 </div>
+<div class="footer">&copy; 2026 Catatan Keuangan </div>
 
 </body>
 </html>
