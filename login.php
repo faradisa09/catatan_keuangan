@@ -137,13 +137,13 @@ if (isset($_POST['login'])) {
         <p class="error"><?= htmlspecialchars($error) ?></p>
     <?php endif; ?>
 
-    <label for="username">Username</label>
+    <label>Username</label>
     <div class="input">
-        <input type="text" name="username" id="username" required>
+        <input type="text" name="username"  required>
     </div>
         <label>Password</label>
         <div class="input">
-            <input type="text" name="username" required>
+            <input type="password" name="password" id="password" required>
             <button type="button" class="mata" aria-label="Lihat password"
                 onclick="const p = document.getElementById('password'); p.type = p.type === 'password' ? 'text' : 'password';">
                 <i class="fa-regular fa-eye"></i>
