@@ -6,7 +6,7 @@ include "cek_login.php";
 
 $id = (int) ($_GET['id'] ?? 0);
 
-$query = mysqli_query($koneksi, "SELECT * FROM transaksi WHERE id='$id'");
+$query = mysqli_query($koneksi, "SELECT * FROM transaksi WHERE id='$id' AND user_id=$uid");
 $data = mysqli_fetch_assoc($query);
 
 if (!$data) {

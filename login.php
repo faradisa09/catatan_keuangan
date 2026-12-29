@@ -23,6 +23,8 @@ if (isset($_POST['login'])) {
         session_regenerate_id(true);
         $_SESSION['login'] = true;
         $_SESSION['username'] = $user['username'];
+        $_SESSION['user_id'] = $user['id'];
+
 
         header("Location: index.php");
         exit;

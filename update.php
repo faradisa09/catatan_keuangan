@@ -11,7 +11,7 @@ $jenis = $_POST['jenis'];
 $jumlah = $_POST['jumlah'];
 
 $query = mysqli_prepare($koneksi,
-"UPDATE transaksi SET tanggal=?, keterangan=?, jenis=?, jumlah=? WHERE id=?");
+"UPDATE transaksi SET tanggal=?, keterangan=?, jenis=?, jumlah=? WHERE id=? AND user_id=$uid");
 
 mysqli_stmt_bind_param($query, "sssii",
 $tanggal, $keterangan, $jenis, $jumlah, $id);

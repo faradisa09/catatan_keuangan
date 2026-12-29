@@ -9,7 +9,7 @@ $
 $cari = $_GET['cari'] ?? '';
 $jenis = $_GET['jenis'] ?? '';
 
-$sql = "SELECT * FROM transaksi WHERE keterangan LIKE ?";
+$sql = "SELECT * FROM transaksi WHERE keterangan LIKE ? AND user_id=$uid";
 $kata = "%" . $cari . "%";
 
 if ($jenis == "Pemasukan" || $jenis == "Pengeluaran") {

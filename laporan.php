@@ -11,7 +11,7 @@ $stmt = mysqli_prepare($koneksi,
     SUM(CASE WHEN jenis='Pemasukan' THEN jumlah ELSE 0 END) AS pemasukan,
     SUM(CASE WHEN jenis='Pengeluaran' THEN jumlah ELSE 0 END) AS pengeluaran
     FROM transaksi
-    WHERE DATE_FORMAT(tanggal, '%Y-%m') = ?"
+    WHERE DATE_FORMAT(tanggal, '%Y-%m') = ? AND user_id=$uid"
 );
 
 mysqli_stmt_bind_param($stmt, "s", $bulan);

@@ -4,9 +4,9 @@ include "koneksi.php";
 include "cek_login.php";
 
 
-$q_masuk  = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pemasukan'");
-$q_keluar = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pengeluaran'");
-$q_jumlah = mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM transaksi") ;
+$q_masuk  = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pemasukan' AND user_id=$uid");
+$q_keluar = mysqli_query($koneksi, "SELECT COALESCE(SUM(jumlah), 0) AS total FROM transaksi WHERE jenis='Pengeluaran'AND user_id=$uid");
+$q_jumlah = mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM transaksi WHERE user_id=$uid") ;
 
 if (!$q_masuk || !$q_keluar || !$q_jumlah) {
     die("Terjadi kesalahan pada query: " . mysqli_error($koneksi));

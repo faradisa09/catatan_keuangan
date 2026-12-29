@@ -7,4 +7,6 @@ if (!isset($_SESSION['login'])) {
     header("Location: login.php");
     exit;
 }
+$uid = (int) ($_SESSION['user_id'] ?? 0);
+
 ?>
