@@ -154,6 +154,7 @@ if (isset($_POST['login'])) {
             Masuk
         </button>
     </form>
+    <a href="register.php" style="color:#60a5fa">Belum punya akun? Daftar</a>
 <small>&copy; 2026 Catatan Keuangan </small>
 
 </body>
