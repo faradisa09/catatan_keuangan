@@ -21,6 +21,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     mysqli_stmt_execute($stmt);
 }
 
-header("Location: index.php");
+header("Location: transaksi.php?pesan=simpan");
 exit;
 ?>

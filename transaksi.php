@@ -82,13 +82,18 @@ $query = mysqli_stmt_get_result($stmt);
             placeholder="Cari keterangan transaksi..."
             value="<?= htmlspecialchars($_GET['cari'] ?? '') ?>"
         >
-        <button type="submit" class="tombol"><i class="fa-solid fa=magnifying-galss"></i>Cari</button>
+        <button type="submit" class="tombol"><i class="fa-solid fa-magnifying-glass"></i>Cari</button>
         <a href="transaksi.php" class="tombol"><i class="fa-solid fa-rotate"></i>Reset</a>
     </form>
 
     <br>
     <a href="tambah.php" class="tombol">+ Tambah Transaksi</a>
 
+    <?php if (($_GET['pesan'] ?? '') == 'simpan'): ?>
+        <p style="background:#dcfce7; color:#166534; padding:10px; border-radius:6px;">
+           <i class="fa-solid fa-circle-check"></i> Data berhasil disimpan.
+        </p>
+    <?php endif; ?>
 
     <table>
         <tr>
@@ -103,16 +108,17 @@ $query = mysqli_stmt_get_result($stmt);
         <?php
         $no = 1;
         while ($data = mysqli_fetch_assoc($query)) {
+            $warna = $data['jenis'] == 'Pemasukan' ? '#166534' : '#b91c1c';
         ?>
-        <tr>
+         <tr>
             <td><?= $no++ ?></td>
             <td><?= htmlspecialchars($data['tanggal']) ?></td>
             <td><?= htmlspecialchars($data['keterangan']) ?></td>
-            <td><?= htmlspecialchars($data['jenis']) ?></td>
-            <td>Rp <?= number_format($data['jumlah'],0,',','.') ?></td>
+            <td style="font-weight:bold; color:<?= $warna ?>"><?= htmlspecialchars($data['jenis']) ?></td>
+            <td>Rp <?= number_format($data['jumlah'], 0, ',', '.') ?></td>
             <td>
                 <a href="edit.php?id=<?= $data['id'] ?>">Edit</a> 
-                <a href="hapus.php?id=<?= $data['id'] ?>" 
+                <a href="hapus.php?id=<?= ($data['id']) ?>
                  onclick="return confirm('Yakin mau hapus data ini? ')">Hapus</a>
                 </a>
             </td>
