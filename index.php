@@ -28,7 +28,7 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
 <head>
     <meta charset="UTF-8">
     <title>Catatan Keuangan</title>
-    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="css/style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         header { position: relative; }
@@ -42,25 +42,66 @@ $terpakai = $pengeluaran > 0 ? round($pengeluaran / $pemasukan * 100) : 0;
         border-radius: 8px;
         padding: 8px 14px;
         text-decoration: none;
+   
+    } 
+    header .menu-atas{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 40px;
+        background: #1e3a8a;
+    } 
+    header.menu-atas .logo {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+    }  
+    header.menu-atas nav {
+        display: flex;
+        gap: 8px;
+        background: none;
+        padding: 0;
+        margin: 0;
     }
-    header a.logout:hover { background: #b91c1c; }
+    header.menu-atas a {
+        color: white;
+        text-decoration: none;
+        padding: 8px 14px;
+        border-radius: 16px;
+        position: static;
+        margin: 0;
+    }
+    header.menu-atas a.aktif {
+        color: white;
+        text-decoration: none;
+        padding: 8px 14px;
+        border-radius: 16px;
+        margin: 0;
+    }
 
+    
+    header a.logout:hover { background: #b91c1c; }
+    header.menu-atas a.aktif { background: #3b82f6; }
+    header.menu-atas a.logout { border: 1px solid white; }
+    header.menu-atas a.logout:hover { background: #b91c1c; }
     </style>
 </head>
 <body>
 
-<header>
-    <a href="logout.php" class="logout"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
-    <h1><i class="fa-solid fa-wallet"></i>CATATAN KEUANGAN</h1>
-    <p>Aplikasi Pengelolaan Keuangan Pribadi</p>
+<header class="menu-atas">
+    
+    <div class="logo"><i class="fa-solid fa-wallet"></i>CATATAN KEUANGAN</div>
+    <nav>
+        <a href="index.php" class="aktif"><i class="fa-solid fa-house"></i> Beranda</a>
+        <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i> Data Transaksi</a>
+        <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i> Tambah Transaksi</a>
+        <a href="laporan.php"><i class="fa-solid fa-chart-column"></i> Laporan</a>
+    </nav>
+    <a href="logout.php" class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
 </header>
 
-<nav>
-    <a href="index.php"><i class="fa-solid fa-house"></i> Beranda</a>
-    <a href="transaksi.php"><i class="fa-solid fa-file-lines"></i> Data Transaksi</a>
-    <a href="tambah.php"><i class="fa-solid fa-circle-plus"></i> Tambah Transaksi</a>
-    <a href="laporan.php"><i class="fa-solid fa-chart-column"></i> Laporan</a>
-</nav>
+
 
 <div class="container">
     <h2>Selamat Datang!</h2>
